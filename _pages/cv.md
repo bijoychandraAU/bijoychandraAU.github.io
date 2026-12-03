@@ -270,9 +270,6 @@ LEADERSHIP & VOLUNTEER
 - Volunteer, Lawnmower Cleaner (Fundraising), ASABE, Auburn University, AL — *2019–2022*
 - Volunteer Manager, Annual Technical Festival, IIT Roorkee, India — *2015*
 
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
+
   
 
