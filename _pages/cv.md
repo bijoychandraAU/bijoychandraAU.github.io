@@ -67,7 +67,7 @@ TEACHING EXPERIENCE
   - **i) NRES-338: Environmental Field Skills**
     - Co-teaching for 12 hours per week for 75 students: Laboratory and Field Experiments include Instrument Calibration, Watershed Delineation & Orienteering using Compass, Differential Leveling, Soil Moisture mapping, River Discharge, Piezometer, and Wells.
     - Revised Environmental Field Skills Lab Manual edition.
-  - **ii) NRES-497: Senior Capstone** | *[in collaboration with Penn State University]*
+  - **ii) NRES-497: Senior Capstone**, *in collaboration with Penn State University*
     - Co-teaching for a total of 1.83 hours per week for 36 students.
     - Mentoring and guiding 7 service-learning projects.
 
