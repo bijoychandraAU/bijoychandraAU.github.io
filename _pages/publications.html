@@ -5,32 +5,28 @@ permalink: /publications/
 author_profile: true
 ---
 
-{% if site.author.googlescholar %}
-  <div class="wordwrap">You can also find my articles on <a href="{{site.author.googlescholar}}">my Google Scholar profile</a>.</div>
-{% endif %}
+<h2>Peer-reviewed</h2>
 
-{% include base_path %}
+<p>[8]. <strong>Takhellambam, B. S.</strong>, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., &amp; Molinari, R. (2024). <strong>Artificial neural network-empowered projected future rainfall intensity-duration-frequency curves under changing climate</strong>. Atmospheric Research, 297, 107122. <a href="https://doi.org/10.1016/j.atmosres.2023.107122">DOI</a></p>
 
-<!-- New style rendering if publication categories are defined -->
-{% if site.publication_category %}
-  {% for category in site.publication_category  %}
-    {% assign title_shown = false %}
-    {% for post in site.publications reversed %}
-      {% if post.category != category[0] %}
-        {% continue %}
-      {% endif %}
-      {% unless title_shown %}
-        <h2>{{ category[1].title }}</h2><hr />
-        {% assign title_shown = true %}
-      {% endunless %}
-      {% include archive-single.html %}
-    {% endfor %}
-  {% endfor %}
-{% else %}
-  {% for post in site.publications reversed %}
-    {% include archive-single.html %}
-  {% endfor %}
-{% endif %}
+<p>[7]. Kumar, H., Srivastava, P., Lamba, J., Lena, B., Diamantopoulos, E., Ortiz, B., <strong>Takhellambam, B.S.</strong>, Morata, G., Bondesan, L., 2023. <strong>A methodology to optimize site-specific field capacity and irrigation thresholds</strong>. Agricultural Water Management 286, 108385. <a href="https://doi.org/10.1016/j.agwat.2023.108385">DOI</a></p>
 
+<p>[6]. Zhao, W., Abhishek, A., <strong>Takhellambam, B.S.</strong>, Zhang, J., Zhao, Y., Kinouchi, T., 2023. <strong>Spatiotemporal variability of current and future sub-daily rainfall in Japan using state-of-the-art high-quality datasets</strong>. Water Resource Research 59, e2022WR03430. <a href="https://doi.org/10.1029/2022WR034305">DOI</a></p>
 
+<p>[5]. <strong>Takhellambam, B.S.</strong>, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. <strong>Projected mid-century rainfall erosivity under climate change over the southeastern United States</strong>. Science of The Total Environment. 161119. <a href="https://doi.org/10.1016/j.scitotenv.2022.161119">DOI</a></p>
 
+<p>[4]. <strong>Takhellambam, B.S.</strong>, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. <strong>Temporal disaggregation of hourly precipitation under changing climate over the Southeast United States</strong>. Scientific Data 9, 11. <a href="https://doi.org/10.1038/s41597-022-01304-7">DOI</a></p>
+
+<p>[3]. Kumar, H., Srivastava, P., Lamba, J., Diamantopoulos, E., Ortiz, B., Morata, G., <strong>Takhellambam, B.S.</strong>, Bondesan, L., 2022. <strong>Site-specific irrigation scheduling using one-layer soil hydraulic properties and inverse modeling</strong>. Agricultural Water Management 273, 107877. <a href="https://doi.org/10.1016/j.agwat.2022.107877">DOI</a></p>
+
+<p>[2]. Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Way, T.R., Sangha, L., <strong>Takhellambam, B.S.</strong>, Morata, G., Molinari, R., 2022. <strong>Within-field variability in nutrients for site-specific agricultural management in irrigated cornfield</strong>. Journal of ASABE, 65, 865–880. <a href="https://doi.org/10.13031/ja.15042">DOI</a></p>
+
+<p>[1]. Kumar, H., Srivastava, P., Ortiz, B.V., Morata, G., <strong>Takhellambam, B.S.</strong>, Lamba, J., Bondesan, L., 2021. <strong>Field-scale spatial and temporal soil water variability in irrigated croplands</strong>. Transactions of the ASABE, 1277–1294. <a href="https://doi.org/10.13031/trans.14335">DOI</a></p>
+
+<h2>Other publications</h2>
+
+<p>[3]. Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Lyon, S.W., <strong>Takhellambam, B.S.</strong>, Morata, G., Bondesan, L., 2023. <strong>Integral Approach of Unsupervised Learning and Temporal Stability in Irrigation Management</strong>, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. <a href="https://elibrary.asabe.org/azdez.asp?JID=5&amp;AID=54325&amp;CID=oma2023&amp;T=1">DOI</a></p>
+
+<p>[2]. <strong>Takhellambam, B.S.</strong>, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. <strong>Projected rainfall erosivity under climate change in the southeastern united states</strong>, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. <a href="https://doi.org/10.13031/aim.202200176">DOI</a></p>
+
+<p>[1]. <strong>Takhellambam, B.S.</strong>, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., 2022. <strong>Assessment of projected change in Intensity-duration-frequency (IDF) curves for Southeastern, United States using Artificial Neural Networks</strong>, in: ASABE Paper No. 2200175. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. <a href="https://doi.org/10.13031/aim.202200175">DOI</a></p>
