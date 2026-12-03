@@ -228,10 +228,10 @@ collections:
   publications:
     output: true
     permalink: /:collection/:path/
-  portfolio:
+  talks:
     output: true
     permalink: /:collection/:path/
-  talks:
+  Gallery:
     output: true
     permalink: /:collection/:path/
 
