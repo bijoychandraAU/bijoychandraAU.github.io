@@ -1,15 +1,15 @@
 ---
-permalink: /markdown/
-title: "Markdown"
+permalink: /Research/
+title: "Research"
 author_profile: true
 redirect_from: 
   - /md/
-  - /markdown.html
+  - /Research.html
 ---
 
 {% include toc %}
 
-## Locations of key files/directories > BIjoy
+## Locations of key files/directories > BIjoy ? research
 
 * Basic config options: _config.yml
 * Top navigation bar config: _data/navigation.yml
