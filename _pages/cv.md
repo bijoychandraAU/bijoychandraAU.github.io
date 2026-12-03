@@ -53,106 +53,105 @@ OTHER PUBLICATIONS
 
 
 TEACHING EXPERIENCE
-====== 
-Co-Instructor | University of Maryland, College Park, MD    	                        Fall 2026
-i)	AGNR230/ENST231: Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems.
-	Co-teaching for 46 students.
-	Developed course materials.
+======
+- **Co-Instructor** | University of Maryland, College Park, MD — *Fall 2026*
+  - **i) AGNR230/ENST231: Artificial Intelligence: Transforming Food, Agricultural, and Environmental Systems**
+    - Co-teaching for 46 students.
+    - Developed course materials.
 
-Teaching Assistant | Purdue University, West Lafayette, IN       	                        Fall 2024
-AGRY-560: Soil Physics
-	Organized and conducted field and laboratory classes (4 hours per week).
-	Mentored, proctored, and evaluated assessments for a class of 14 students (5 hours per week).
+- **Teaching Assistant** | Purdue University, West Lafayette, IN — *Fall 2024*
+  - **i) AGRY-560: Soil Physics**
+    - Organized and conducted field and laboratory classes (4 hours per week).
+    - Mentored, proctored, and evaluated assessments for a class of 14 students (5 hours per week).
 
-Co-Instructor | Purdue University, West Lafayette, IN    	       Spring 2024 & 2025
-ii)	NRES-338: Environmental Field Skills.
-	Co-teaching for 12 hours per week for 75 students: Laboratory and Field Experiments include Instrument Calibration, Watershed Delineation & Orienteering using Compass, Differential Leveling, Soil Moisture mapping, River Discharge, Piezometer, and Wells.
-	Revised Environmental Field Skills Lab Manual edition.
+- **Co-Instructor** | Purdue University, West Lafayette, IN — *Spring 2024 & 2025*
+  - **i) NRES-338: Environmental Field Skills**
+    - Co-teaching for 12 hours per week for 75 students: Laboratory and Field Experiments include Instrument Calibration, Watershed Delineation & Orienteering using Compass, Differential Leveling, Soil Moisture mapping, River Discharge, Piezometer, and Wells.
+    - Revised Environmental Field Skills Lab Manual edition.
+  - **ii) NRES-497: Senior Capstone** | *[in collaboration with Penn State University]*
+    - Co-teaching for a total of 1.83 hours per week for 36 students.
+    - Mentoring and guiding 7 service-learning projects.
 
-iii)	NRES-497: Senior Capstone | [in collaboration with Penn State University]
-	Co-teaching for a total of 1.83 hours per week for 36 students.
-	Mentoring and guiding 7 service-learning projects.
+- **Teaching Assistant** | Auburn University, Auburn, AL — *Fall 2021*
+  - **i) Graduate Teaching Assistant (R Programming for Data Science)**
+    - Evaluated, developed assignments, and tutored 28 graduate students weekly.
 
-Teaching Assistant | Auburn University, Auburn, AL       	                        Fall 2021
-Graduate Teaching Assistant (R Programming for Data Science)
-	Evaluated, developed assignments, and tutored 28 graduate students weekly.
+- **Curriculum Development Assistant** | Auburn University, Auburn, AL — *Mar 2021*
+  - Developed course material on Soil and Water Assessment Tool Calibration & Uncertainty Programs (SWAT-CUP) for graduate course in Watershed Modeling.
 
-Curriculum Development Assistant | Auburn University, Auburn, AL       	                        Mar 2021
-	Developed course material on Soil and Water Assessment Tool Calibration & Uncertainty Programs (SWAT-CUP) for graduate course in Watershed Modeling.
+
 
 TEACHING CERTIFICATION
-====== 
-Certificate of Foundations in College Teaching | Purdue University, West Lafayette, IN    Fall 2024
-	Reflected on teaching values, explored evidence-based methods, engaged with peers, considered impacts on personal practice, and identified resources for ongoing growth.
+======
+- **Certificate of Foundations in College Teaching** | Purdue University, West Lafayette, IN — *Fall 2024*
+  - Reflected on teaching values, explored evidence-based methods, engaged with peers, considered impacts on personal practice, and identified resources for ongoing growth.
 
-Certificate of Practice in College Teaching | Purdue University, West Lafayette, IN  	    Spring 2024
-	Examined and addressed key challenges and opportunities in teaching, with a focus on measuring success and improvement.
-
+- **Certificate of Practice in College Teaching** | Purdue University, West Lafayette, IN — *Spring 2024*
+  - Examined and addressed key challenges and opportunities in teaching, with a focus on measuring success and improvement.
+ 
 RESEARCH EXPERIENCE
-====== 
-Senior Faculty Specialist | University of Maryland, College Park, MD    	          Jan 2026 - Present
-	Impacts of changing environments on agriculture and water resources over Mid-Atlantic region of US.
-	Climate adaptation and mitigation for agriculture.
+======
+- **Senior Faculty Specialist** | University of Maryland, College Park, MD — *Jan 2026 – Present*
+  - Impacts of changing environments on agriculture and water resources over Mid-Atlantic region of US.
+  - Climate adaptation and mitigation for agriculture.
 
-Postdoctoral Research Assistant | Purdue University, West Lafayette, IN    	      Oct 2023 – Jan 2026
-	Hydrological model development: Integrating subsurface drainage processes into the Variable Infiltration Capacity (VIC) model for poorly drained soils in the U.S. Corn Belt at field and watershed scales. 
-	Crop water stress assessment using Unmanned Aerial System (UAS) imagery.
-	Development of irrigation management strategies for corn and soybean using in-situ soil moisture sensors.
+- **Postdoctoral Research Assistant** | Purdue University, West Lafayette, IN — *Oct 2023 – Jan 2026*
+  - Hydrological model development: Integrating subsurface drainage processes into the Variable Infiltration Capacity (VIC) model for poorly drained soils in the U.S. Corn Belt at field and watershed scales.
+  - Crop water stress assessment using Unmanned Aerial System (UAS) imagery.
+  - Development of irrigation management strategies for corn and soybean using in-situ soil moisture sensors.
 
-Graduate Research Assistant | Auburn University, Auburn, AL    	     Jan 2019 – Aug 2023
-	Developed high-temporal resolution precipitation using in-situ and NetCDF datasets.
-	Developed PrecipTDS, an R-package for generating future projected 15-minute rainfall for different climate models.
-	Quantify projected mid-century rainfall erosivity under climate change over the Southeast United States. 
-	Developed artificial neural network-empowered projected future rainfall intensity-duration-frequency curves under a changing climate.
-	Quantified uncertainty in rainfall intensity-duration-frequency curves using artificial neural network and bootstrapping resampling technique.
-	Hydrological and water quality analysis with the Soil and Water Assessment Tool (SWAT) model.
+- **Graduate Research Assistant** | Auburn University, Auburn, AL — *Jan 2019 – Aug 2023*
+  - Developed high-temporal resolution precipitation using in-situ and NetCDF datasets.
+  - Developed PrecipTDS, an R-package for generating future projected 15-minute rainfall for different climate models.
+  - Quantified projected mid-century rainfall erosivity under climate change over the Southeast United States.
+  - Developed artificial neural network-empowered projected future rainfall intensity-duration-frequency curves under a changing climate.
+  - Quantified uncertainty in rainfall intensity-duration-frequency curves using artificial neural network and bootstrapping resampling technique.
+  - Hydrological and water quality analysis with the Soil and Water Assessment Tool (SWAT) model.
 
-Research Associate | ICAR NEH-Region, India	    Aug 2017 – Nov 2018
-	Developed Best Practice Management (BMPs) under changing climate for a small-hilly watershed area using the Watershed Erosion Prediction Project (WEPP) model.
-	Conducted field and laboratory soil textural analysis for different farming systems.
+- **Research Associate** | ICAR NEH-Region, India — *Aug 2017 – Nov 2018*
+  - Developed Best Management Practices (BMPs) under changing climate for a small-hilly watershed area using the Watershed Erosion Prediction Project (WEPP) model.
+  - Conducted field and laboratory soil textural analysis for different farming systems.
 
-Junior Research Fellow | NIT Meghalaya, India	     Jan 2017 – Aug 2017
-	Performed cost-effective combination of T-head groynes for riverbank protection.
+- **Junior Research Fellow** | NIT Meghalaya, India — *Jan 2017 – Aug 2017*
+  - Performed cost-effective combination of T-head groynes for riverbank protection.
 
-Graduate Research Assistant | IIT Roorkee, India                	       Jul 2014 – Jun 2016
-	Evaluated 1-D unsteady flow using Hydrologic Engineering Center’s (CEIWR-HEC) River Analysis System (HEC-RAS) hydraulic model.
-	Developed a HEC-RAS model for estimation of unsteady flow over two rivers of Chattahoochee and Godavari.
-	Collected daily Weather station data.
-	Measured river cross-sections and flow discharge. 
+- **Graduate Research Assistant** | IIT Roorkee, India — *Jul 2014 – Jun 2016*
+  - Evaluated 1-D unsteady flow using Hydrologic Engineering Center’s (CEIWR-HEC) River Analysis System (HEC-RAS) hydraulic model.
+  - Developed a HEC-RAS model for estimation of unsteady flow over two rivers of Chattahoochee and Godavari.
+  - Collected daily weather station data.
+  - Measured river cross-sections and flow discharge.
 
-
-
-Research Intern | ICAR-NAARM, India                	     Mar 2014 – Apr 2014
-	Application of GIS in Soil and Water Conservation Engineering. 
+- **Research Intern** | ICAR-NAARM, India — *Mar 2014 – Apr 2014*
+  - Application of GIS in Soil and Water Conservation Engineering.   
 
 AWARDS AND HONORS
 ====== 
-	Postdoctoral Professional Development Travel Award, Purdue University			    2024
-	Distinguished PhD Dissertation Award, Auburn University                                               	    2024
-	Winner Graduate Research Paper Award, AABFEIO, ASABE, Omaha, NE                          2023
-	Travel Fellowship, Graduate Student Council, Auburn University, AL                                  2023
-	Outstanding Research Paper Award, The Southeastern Universities Graduate Research Symposium, The University of Alabama 							    2023                                                                                        
-	Auburn University’s Outstanding Doctoral Student Award		                                        2023
-	Member Alpha Epsilon honorary society							    2023
-	Winner Graduate Research Showcase Poster competition, AU, AL                                           2022
-	Winner Boyd-Scott Graduate Research Award, Houston, TX 	   	                            2022
-	Winner Graduate Research Paper Award, AABFEIO, ASABE, Houston, TX                         2022
-	Registration waiver for Annual International Meeting (ASABE), Houston, TX      	    2022
-	Registration waiver for HydroML symposium, Penn State University, PA    	                2022
-	Travel Fellowship, Graduate Student Council, Auburn University, AL                                  2022
-	Travel Grant, NSF-Funded HydroML conference, Penn State University, PA                         2022
-	Travel Grant, American Geophysical Union (AGU) Fall Meeting, Virtual                              2021
-	Indian Council of Agricultural Research National Eligibility Test (ICAR-NET), India               2018
-	Merit fellowship, Ministry of Education, India                                                                   2014-16
-	Mr. Fresher, IIT Roorkee, India                                                                                                2014
-	Graduate Aptitude Test in Engineering (GATE), All India Rank 19, India        	                2014
-	Second in Intensive training program on science communication, India                                 2013
-	Merit fellowship, Northeastern Council, India                                                                    2010-14
-	State Merit Scholarship, Government of Manipur, India                                                    2010-14
-	Indian Oil Merit Scholarships Scheme for secondary education, India                               2008-10
-	Dakshana Foundation Scholarship, IIT-JEE Coaching Program, Guwahati, India                  2008
-	Selected combined annual training camp for National Cadet Corps, India                               2007
-	National Cadet Corps-A certificate, India                                                                                           2007
+*	Postdoctoral Professional Development Travel Award, Purdue University,  2024
+*	Distinguished PhD Dissertation Award, Auburn University                                               	    2024
+*	Winner Graduate Research Paper Award, AABFEIO, ASABE, Omaha, NE                          2023
+*	Travel Fellowship, Graduate Student Council, Auburn University, AL                                  2023
+*	Outstanding Research Paper Award, The Southeastern Universities Graduate Research Symposium, The University of Alabama 							    2023
+*	Auburn University’s Outstanding Doctoral Student Award		                                        2023
+*	Member Alpha Epsilon honorary society							    2023
+*	Winner Graduate Research Showcase Poster competition, AU, AL                                           2022
+*	Winner Boyd-Scott Graduate Research Award, Houston, TX 	   	                            2022
+*	Winner Graduate Research Paper Award, AABFEIO, ASABE, Houston, TX                         2022
+*	Registration waiver for Annual International Meeting (ASABE), Houston, TX      	    2022
+*	Registration waiver for HydroML symposium, Penn State University, PA    	                2022
+*	Travel Fellowship, Graduate Student Council, Auburn University, AL                                  2022
+*	Travel Grant, NSF-Funded HydroML conference, Penn State University, PA                         2022
+*	Travel Grant, American Geophysical Union (AGU) Fall Meeting, Virtual                              2021
+*	Indian Council of Agricultural Research National Eligibility Test (ICAR-NET), India               2018
+*	Merit fellowship, Ministry of Education, India                                                                   2014-16
+*	Mr. Fresher, IIT Roorkee, India                                                                                                2014
+*	Graduate Aptitude Test in Engineering (GATE), All India Rank 19, India        	                2014
+*	Second in Intensive training program on science communication, India                                 2013
+*	Merit fellowship, Northeastern Council, India                                                                    2010-14
+*	State Merit Scholarship, Government of Manipur, India                                                    2010-14
+*	Indian Oil Merit Scholarships Scheme for secondary education, India                               2008-10
+*	Dakshana Foundation Scholarship, IIT-JEE Coaching Program, Guwahati, India                  2008
+*	Selected combined annual training camp for National Cadet Corps, India                               2007
+*	National Cadet Corps-A certificate, India                                                                                           2007
 
 CONFERENCE & SEMINARS (ORAL PRESENTATIONS)
 ====== 
@@ -231,31 +230,31 @@ CONFERENCES & SEMINARS (POSTER PRESENTATIONS)
 TECHNICAL TRAININGS & GRANT
 ====== 
 
-	WRF Tutorial, Feb3-7, National Center for Atmospheric Research (Virtual)                         2025
-	Development of WEPP Soil erosion by USDA-ARS West Lafayette, IN                               2023	                                         
-	Greening Agriculture: Automating Crop Eco-Intensification For Sustainability (Gr-Aces), USDA-AFRI (Not-Funded)                                                                                                          2023
-	Grant Writing for Beginner, Office of University Writing, Auburn University                        2020
-	Waterhackweek workshop, University of Washington, Virtual                            		    2020
-	1-day workshop on Modelling Fate and transport of Soil-Water Pollutants, IIT-Roorkee       2016
+*	WRF Tutorial, Feb3-7, National Center for Atmospheric Research (Virtual), 2025
+*	Development of WEPP Soil erosion by USDA-ARS West Lafayette, IN , 2023
+*	Greening Agriculture: Automating Crop Eco-Intensification For Sustainability (Gr-Aces), USDA-AFRI (Not-Funded), 2023
+*	Grant Writing for Beginner, Office of University Writing, Auburn University,                        2020
+*	Waterhackweek workshop, University of Washington, Virtual,                            		    2020
+*	1-day workshop on Modelling Fate and transport of Soil-Water Pollutants, IIT-Roorkee,2016
 
 PROFESSIONAL MEMBERSHIPS
 ====== 
 
-	American Society of Agricultural and Biological Engineers (ASABE)
-	American Geophysical Union (AGU)
-	American Water Resources Association (AWRA)
-	Association of Agricultural, Biological, and Food Engineers of Indian Origin (AABFEIO)
-	Alabama Section of the American Water Resources Association 
-	American Society of Civil Engineers (ASCE)
+*	American Society of Agricultural and Biological Engineers (ASABE)
+*	American Geophysical Union (AGU)
+*	American Water Resources Association (AWRA)
+*	Association of Agricultural, Biological, and Food Engineers of Indian Origin (AABFEIO)
+*	Alabama Section of the American Water Resources Association
+*	American Society of Civil Engineers (ASCE)
 
 SERVICES
 ====== 
-	Journal Reviewer (~ 20) | CATENA, Frontier in Artificial Intelligence, Modeling Earth Systems and Environment, International Soil and Water Conservation Research, Geoscientific Model Development, Science of the Total Environment, Journal of Hydrology: Regional Studies,| Agricultural Systems, Computers and Electronics in Agriculture, Applied engineering in agriculture, Transactions of the ASABE, Groundwater for sustainable development, Atmosfera, MDPI, Stochastic Environmental Research and Risk Assessment, Scientific Data, Environmental Modelling & Software, Hydrology and Earth System Sciences.
+* Journal Reviewer (~ 20) | CATENA, Frontier in Artificial Intelligence, Modeling Earth Systems and Environment, International Soil and Water Conservation Research, Geoscientific Model Development, Science of the Total Environment, Journal of Hydrology: Regional Studies,| Agricultural Systems, Computers and Electronics in Agriculture, Applied engineering in agriculture, Transactions of the ASABE, Groundwater for sustainable development, Atmosfera, MDPI, Stochastic Environmental Research and Risk Assessment, Scientific Data, Environmental Modelling & Software, Hydrology and Earth System Sciences.
 
 Mentoring
 ====== 
-	Mentored and recruited undergraduate ambassador students in the Natural Resources & Environmental Sciences (NRES) Undergraduate program at Purdue University; planned and conducted outreach programs.
-	Guided graduate and undergraduate students in fellowship and internship applications, including recommendation letters for Fulbright Master's Fellowship and Summer Internship programs; provided advising support for PhD program.
+* Mentored and recruited undergraduate ambassador students in the Natural Resources & Environmental Sciences (NRES) Undergraduate program at Purdue University; planned and conducted outreach programs.
+* Guided graduate and undergraduate students in fellowship and internship applications, including recommendation letters for Fulbright Master's Fellowship and Summer Internship programs; provided advising support for the PhD program.
 
 LEADERSHIP & VOLUNTEER
 ====== 
