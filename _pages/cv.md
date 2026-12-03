@@ -53,17 +53,17 @@ OTHER PUBLICATIONS
 
 TEACHING EXPERIENCE
 ======
-- **Co-Instructor** | University of Maryland, College Park, MD — *Fall 2026*
+- **Co-Instructor**, University of Maryland, College Park, MD — *Fall 2026*
   - **i) AGNR230/ENST231: Artificial Intelligence: Transforming Food, Agricultural, and Environmental Systems**
     - Co-teaching for 46 students.
     - Developed course materials.
 
-- **Teaching Assistant** | Purdue University, West Lafayette, IN — *Fall 2024*
+- **Teaching Assistant**, Purdue University, West Lafayette, IN — *Fall 2024*
   - **i) AGRY-560: Soil Physics**
     - Organized and conducted field and laboratory classes (4 hours per week).
     - Mentored, proctored, and evaluated assessments for a class of 14 students (5 hours per week).
 
-- **Co-Instructor** | Purdue University, West Lafayette, IN — *Spring 2024 & 2025*
+- **Co-Instructor**, Purdue University, West Lafayette, IN — *Spring 2024 & 2025*
   - **i) NRES-338: Environmental Field Skills**
     - Co-teaching for 12 hours per week for 75 students: Laboratory and Field Experiments include Instrument Calibration, Watershed Delineation & Orienteering using Compass, Differential Leveling, Soil Moisture mapping, River Discharge, Piezometer, and Wells.
     - Revised Environmental Field Skills Lab Manual edition.
@@ -71,33 +71,33 @@ TEACHING EXPERIENCE
     - Co-teaching for a total of 1.83 hours per week for 36 students.
     - Mentoring and guiding 7 service-learning projects.
 
-- **Teaching Assistant** | Auburn University, Auburn, AL — *Fall 2021*
+- **Teaching Assistant**, Auburn University, Auburn, AL — *Fall 2021*
   - **i) Graduate Teaching Assistant (R Programming for Data Science)**
     - Evaluated, developed assignments, and tutored 28 graduate students weekly.
 
-- **Curriculum Development Assistant** | Auburn University, Auburn, AL — *Mar 2021*
+- **Curriculum Development Assistant**, Auburn University, Auburn, AL — *Mar 2021*
   - Developed course material on Soil and Water Assessment Tool Calibration & Uncertainty Programs (SWAT-CUP) for graduate course in Watershed Modeling.
 
 TEACHING CERTIFICATION
 ======
-- **Certificate of Foundations in College Teaching** | Purdue University, West Lafayette, IN — *Fall 2024*
+- **Certificate of Foundations in College Teaching**, Purdue University, West Lafayette, IN — *Fall 2024*
   - Reflected on teaching values, explored evidence-based methods, engaged with peers, considered impacts on personal practice, and identified resources for ongoing growth.
 
-- **Certificate of Practice in College Teaching** | Purdue University, West Lafayette, IN — *Spring 2024*
+- **Certificate of Practice in College Teaching**, Purdue University, West Lafayette, IN — *Spring 2024*
   - Examined and addressed key challenges and opportunities in teaching, with a focus on measuring success and improvement.
 
 RESEARCH EXPERIENCE
 ======
-- **Senior Faculty Specialist** | University of Maryland, College Park, MD — *Jan 2026 – Present*
+- **Senior Faculty Specialist**, University of Maryland, College Park, MD — *Jan 2026 – Present*
   - Impacts of changing environments on agriculture and water resources over Mid-Atlantic region of US.
   - Climate adaptation and mitigation for agriculture.
 
-- **Postdoctoral Research Assistant** | Purdue University, West Lafayette, IN — *Oct 2023 – Jan 2026*
+- **Postdoctoral Research Assistant**, Purdue University, West Lafayette, IN — *Oct 2023 – Jan 2026*
   - Hydrological model development: Integrating subsurface drainage processes into the Variable Infiltration Capacity (VIC) model for poorly drained soils in the U.S. Corn Belt at field and watershed scales.
   - Crop water stress assessment using Unmanned Aerial System (UAS) imagery.
   - Development of irrigation management strategies for corn and soybean using in-situ soil moisture sensors.
 
-- **Graduate Research Assistant** | Auburn University, Auburn, AL — *Jan 2019 – Aug 2023*
+- **Graduate Research Assistant**, Auburn University, Auburn, AL — *Jan 2019 – Aug 2023*
   - Developed high-temporal resolution precipitation using in-situ and NetCDF datasets.
   - Developed PrecipTDS, an R-package for generating future projected 15-minute rainfall for different climate models.
   - Quantified projected mid-century rainfall erosivity under climate change over the Southeast United States.
@@ -105,20 +105,20 @@ RESEARCH EXPERIENCE
   - Quantified uncertainty in rainfall intensity-duration-frequency curves using artificial neural network and bootstrapping resampling technique.
   - Hydrological and water quality analysis with the Soil and Water Assessment Tool (SWAT) model.
 
-- **Research Associate** | ICAR NEH-Region, India — *Aug 2017 – Nov 2018*
+- **Research Associate**, ICAR NEH-Region, India — *Aug 2017 – Nov 2018*
   - Developed Best Management Practices (BMPs) under changing climate for a small-hilly watershed area using the Watershed Erosion Prediction Project (WEPP) model.
   - Conducted field and laboratory soil textural analysis for different farming systems.
 
-- **Junior Research Fellow** | NIT Meghalaya, India — *Jan 2017 – Aug 2017*
+- **Junior Research Fellow**, NIT Meghalaya, India — *Jan 2017 – Aug 2017*
   - Performed cost-effective combination of T-head groynes for riverbank protection.
 
-- **Graduate Research Assistant** | IIT Roorkee, India — *Jul 2014 – Jun 2016*
+- **Graduate Research Assistant**, IIT Roorkee, India — *Jul 2014 – Jun 2016*
   - Evaluated 1-D unsteady flow using Hydrologic Engineering Center’s (CEIWR-HEC) River Analysis System (HEC-RAS) hydraulic model.
   - Developed a HEC-RAS model for estimation of unsteady flow over two rivers of Chattahoochee and Godavari.
   - Collected daily weather station data.
   - Measured river cross-sections and flow discharge.
 
-- **Research Intern** | ICAR-NAARM, India — *Mar 2014 – Apr 2014*
+- **Research Intern**, ICAR-NAARM, India — *Mar 2014 – Apr 2014*
   - Application of GIS in Soil and Water Conservation Engineering.
 
 AWARDS AND HONORS
