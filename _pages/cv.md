@@ -16,39 +16,24 @@ Education
 * B.S. in GitHub, GitHub University, 2012
 
 EDUCATION
-======
-Auburn University, Auburn, AL	                                                                             	         Aug 2023 
-* Ph.D. in Biosystem Engineering (Statistics Minor). 
-Dissertation | Climate Change Implications on Rainfall Erosivity and Intensity Duration Frequency (IDF) Curves over the Southeast United States.
-
-Indian Institute of Technology (IIT), Roorkee, India	           Jun 2016
-** M.S. in Hydrology | (First Class with Distinction).
-Thesis | Flood Discharge Estimation Only Using at-site Stage Information.
-
-Central Agricultural University, Imphal, India	          Aug 2014
-B.S. in Agricultural Engineering.  
+======                                                                            	       
+* Ph.D. in Biosystem Engineering (Statistics Minor), 2023
+* M.S. in Hydrology, 2016
+* B.S. in Agricultural Engineering, 2014 
 
 PROFESSIONAL APPOINTMENTS
-Senior Faculty Specialist	          Jan 2026 – Present
-Maryland Agricultural Experiment Station,
-College of Agriculture and Natural Resources, University of Maryland
-
-Postdoctoral Research Assistant	      Oct 2023 – Jan 2026
-Department of Agronomy, Purdue University
-Natural Resources and Environmental Science (NRES), Purdue University
-
-Research Associate	    Aug 2017 – Nov 2018
-Division of Natural Resource Management, ICAR NEH Region, Meghalaya, India.
+====== 
+* Senior Faculty Specialist,  MAES, University of Maryland, Jan 2026 – Present
+* Postdoctoral Research Assistant, Department of Agronomy, Purdue University & Natural Resources and Environmental Science (NRES), Purdue University,  Oct 2023 – Jan 2026
+* Research Associate, Division of Natural Resource Management, ICAR NEH Region, Meghalaya, India, Aug 2017 – Nov 2018
 
 PEER-REVIEWED PUBLICATIONS
+====== 
 [9] Takhellambam, B.S., Srivastava, P., Lamba, Kumar, H., Molinari, R., (2026). A Bayesian framework for uncertainty quantification of rainfall Intensity–Duration–Frequency (IDF) curves, Atmospheric Research, p.109165, https://doi.org/10.1016/j.atmosres.2026.109165.
 
 [8] Takhellambam, B.S., Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., Molinari, R., 2023. Artificial neural network-empowered projected future rainfall Intensity-Duration-Frequency curves. Atmospheric Research, 297, p.107122. https://doi.org/10.1016/j.atmosres.2023.107122.
 
 [7] Kumar, H., Srivastava, P., Lamba, J., Lena, B., Diamantopoulos, E., Ortiz, B., Takhellambam, B.S., Morata, G., Bondesan, L., 2023. A methodology to optimize site-specific field capacity and irrigation thresholds. Agricultural Water Management 286, 108385. https://doi.org/10.1016/j.agwat.2023.108385.
-
-
-
 
 [6] Zhao, W., Abhishek, A., Takhellambam, B.S., Zhang, J., Zhao, Y., Kinouchi, T., 2023. Spatiotemporal variability of current and future sub-daily rainfall in Japan using state-of-the-art high-quality datasets. Water Resources Research 59, e2022WR03430. https://doi.org/10.1029/2022WR034305.
 
@@ -63,6 +48,7 @@ PEER-REVIEWED PUBLICATIONS
 [1] Kumar, H., Srivastava, P., Ortiz, B.V., Morata, G., Takhellambam, B.S., Lamba, J., Bondesan, L., 2021. Field-scale spatial and temporal soil water variability in irrigated croplands. Transactions of the ASABE 64, 1277–1294. https://doi.org/10.13031/trans.14335. 
 
 OTHER PUBLICATIONS
+====== 
 [4] Bowling, L., and B. Takhellambam, 2024, Environmental Field Skills Lab Manual, Purdue University Course Materials.
 
 [3] Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Lyon, S.W., Takhellambam, B.S., Morata, G., Bondesan, L., 2023. Integral Approach of Unsupervised Learning and Temporal Stability in Irrigation Management, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. https://doi: 10.13031/aim.202301023.
@@ -72,16 +58,8 @@ OTHER PUBLICATIONS
 [1] Takhellambam, B.S., Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., 2022. Assessment of projected change in Intensity-duration-frequency (IDF) curves for Southeastern, United States using Artificial Neural Networks., in: ASABE Paper No. 2200175. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. https://doi.org/10.13031/aim.202200175.
 
 
-
-
-IN PROGRESS/UNDER REVIEW PUBLICATIONS
-[3] Bowling, L.C., Lee, C., Chiu, C.M., Jame, S. , Rutkowski, S.R., Cherkauer, K.A., Takhellambam, B.S., Agricultural Subsurface Drainage In The Variable Infiltration Capacity Land Surface Scheme, Global and Planetary Change (in progress).
-
-[2] Takhellambam, B.S., Bowling, L., and Yang, D. Corn and Soybean Irrigation Using Sensor-Based Soil Monitoring and Checkbook Methods Under Different Irrigation Management, Transactions of the ASABE (in progress).
-
-[1] Karki, R., Takhellambam, B.S., Srivastava, P., 2026, Performance Evaluation of Gridded Climate Data for Capturing Trends and Extremes in Temperature and Precipitation over the Mid-Atlantic Region of US, International Journal of Climatology (in revision).
-
 TEACHING EXPERIENCE
+====== 
 Co-Instructor | University of Maryland, College Park, MD    	                        Fall 2026
 i)	AGNR230/ENST231: Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems.
 	Co-teaching for 46 students.
@@ -109,6 +87,7 @@ Curriculum Development Assistant | Auburn University, Auburn, AL       	        
 	Developed course material on Soil and Water Assessment Tool Calibration & Uncertainty Programs (SWAT-CUP) for graduate course in Watershed Modeling.
 
 TEACHING CERTIFICATION
+====== 
 Certificate of Foundations in College Teaching | Purdue University, West Lafayette, IN    Fall 2024
 	Reflected on teaching values, explored evidence-based methods, engaged with peers, considered impacts on personal practice, and identified resources for ongoing growth.
 
@@ -116,6 +95,7 @@ Certificate of Practice in College Teaching | Purdue University, West Lafayette,
 	Examined and addressed key challenges and opportunities in teaching, with a focus on measuring success and improvement.
 
 RESEARCH EXPERIENCE
+====== 
 Senior Faculty Specialist | University of Maryland, College Park, MD    	          Jan 2026 - Present
 	Impacts of changing environments on agriculture and water resources over Mid-Atlantic region of US.
 	Climate adaptation and mitigation for agriculture.
@@ -152,6 +132,7 @@ Research Intern | ICAR-NAARM, India                	     Mar 2014 – Apr 2014
 	Application of GIS in Soil and Water Conservation Engineering. 
 
 AWARDS AND HONORS
+====== 
 	Postdoctoral Professional Development Travel Award, Purdue University			    2024
 	Distinguished PhD Dissertation Award, Auburn University                                               	    2024
 	Winner Graduate Research Paper Award, AABFEIO, ASABE, Omaha, NE                          2023
@@ -180,6 +161,7 @@ AWARDS AND HONORS
 	National Cadet Corps-A certificate, India                                                                                           2007
 
 CONFERENCE & SEMINARS (ORAL PRESENTATIONS)
+====== 
 [16] Takhellambam, B. S., Bowling, C.L., Cherkauer, K.A. (Jun. 2025). Climate-Resilient Irrigation: UAS-Based Approaches for Estimating Crop Water Requirements. 44th Indiana Water Resources Association Symposium, Brown County State Park, Nashville, IN
 
 [15] Takhellambam, B. S., Bowling, C.L., Cherkauer, K.A. (Jun. 2025). Climate-Resilient Irrigation: UAS-Based Approaches for Estimating Crop Water Requirements. UCOWR/NIWR 2025 Annual Conference, Minneapolis, MN.
@@ -212,7 +194,10 @@ CONFERENCE & SEMINARS (ORAL PRESENTATIONS)
 [2] Kumar, H., Srivastava, P., Ortiz, B.V., Takhellambam, B. S., Morata, G., Luca, B., Lamba, J. (2020). Spatiotemporal soil moisture variability in corn and cotton fields with uniform irrigation during the growing season. American Geophysical Union, Fall Meeting, Virtual.
 
 [1] Takhellambam, B. S., Lamba, J. (2020). Temporal disaggregation to quarterly-hour projected precipitation over southeastern USA. Finish in Five competition, Auburn University, AL.
+
 CONFERENCES & SEMINARS (POSTER PRESENTATIONS)
+====== 
+
 [18] Takhellambam, B.S., Kumar, H., Srivastava, P., (May 2026). Neural Network–Enabled Modeling of Sub-hourly Rainfall and Projected Rainfall Intensity-Duration-Frequency (IDF) Curves, Artificial Intelligence Interdisciplinary Institute at Maryland (AIM) Research and Learning Symposium, University of Maryland.
 
 [17] Takhellambam, B. S., Bowling, C.L., Lee, C.I. (Dec. 2024). Agricultural Subsurface Drainage In The Variable Infiltration Capacity Land Surface Scheme. American Geophysical Union 2024 Annual Meeting, Washington D.C.
@@ -250,6 +235,8 @@ CONFERENCES & SEMINARS (POSTER PRESENTATIONS)
 [1] Takhellambam, B. S., Lamba, J. (2021). A modified stochastic generation of high temporal resolution quarter-hour precipitation. Auburn Research symposium, Auburn University, AL.
 
 TECHNICAL TRAININGS & GRANT
+====== 
+
 	WRF Tutorial, Feb3-7, National Center for Atmospheric Research (Virtual)                         2025
 	Development of WEPP Soil erosion by USDA-ARS West Lafayette, IN                               2023	                                         
 	Greening Agriculture: Automating Crop Eco-Intensification For Sustainability (Gr-Aces), USDA-AFRI (Not-Funded)                                                                                                          2023
@@ -258,6 +245,8 @@ TECHNICAL TRAININGS & GRANT
 	1-day workshop on Modelling Fate and transport of Soil-Water Pollutants, IIT-Roorkee       2016
 
 PROFESSIONAL MEMBERSHIPS
+====== 
+
 	American Society of Agricultural and Biological Engineers (ASABE)
 	American Geophysical Union (AGU)
 	American Water Resources Association (AWRA)
@@ -265,17 +254,17 @@ PROFESSIONAL MEMBERSHIPS
 	Alabama Section of the American Water Resources Association 
 	American Society of Civil Engineers (ASCE)
 
-
-
-
 SERVICES
+====== 
 	Journal Reviewer (~ 20) | CATENA, Frontier in Artificial Intelligence, Modeling Earth Systems and Environment, International Soil and Water Conservation Research, Geoscientific Model Development, Science of the Total Environment, Journal of Hydrology: Regional Studies,| Agricultural Systems, Computers and Electronics in Agriculture, Applied engineering in agriculture, Transactions of the ASABE, Groundwater for sustainable development, Atmosfera, MDPI, Stochastic Environmental Research and Risk Assessment, Scientific Data, Environmental Modelling & Software, Hydrology and Earth System Sciences.
 
 Mentoring
+====== 
 	Mentored and recruited undergraduate ambassador students in the Natural Resources & Environmental Sciences (NRES) Undergraduate program at Purdue University; planned and conducted outreach programs.
 	Guided graduate and undergraduate students in fellowship and internship applications, including recommendation letters for Fulbright Master's Fellowship and Summer Internship programs; provided advising support for PhD program.
 
 LEADERSHIP & VOLUNTEER
+====== 
 	Organized 8th Annual AGNR Cornerstone event, University of Maryland 2026
 	Organized a 4-H outreach event representing NRES at Purdue University      	                2025
 	Moderator for an oral session, UCOWR/NIWR Annual Conference, Minneapolis, MN 	    2025
@@ -300,6 +289,4 @@ LEADERSHIP & VOLUNTEER
     {% include archive-single-cv.html %}
   {% endfor %}</ul>
   
-Service and leadership
-======
-* Currently signed in to 43 different slack teams
+
