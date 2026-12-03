@@ -9,12 +9,6 @@ redirect_from:
 
 {% include base_path %}
 
-Education
-======
-* Ph.D in Version Control Theory, GitHub University, 2018 (expected)
-* M.S. in Jekyll, GitHub University, 2014
-* B.S. in GitHub, GitHub University, 2012
-
 EDUCATION
 ======                                                                            	       
 * Ph.D. in Biosystem Engineering (Statistics Minor), 2023
@@ -265,24 +259,24 @@ Mentoring
 
 LEADERSHIP & VOLUNTEER
 ====== 
-	Organized 8th Annual AGNR Cornerstone event, University of Maryland 2026
-	Organized a 4-H outreach event representing NRES at Purdue University      	                2025
-	Moderator for an oral session, UCOWR/NIWR Annual Conference, Minneapolis, MN 	    2025
-	American Geophysical Union (AGU24) OSPA Reviewer					    2024
-	Members at Large, AABFEIO, ASABE							   2024
-	Volunteer for judging Fall Undergraduate Research Expo, Purdue University, IN                2023
-	Volunteer for Commencement ceremonies, Auburn University, AL                                              2022
-	Volunteer to assist the moderator at the Alabama Water Resources Conference, AL                  2022
-	Volunteer for Gator-Byte (Water quality) Testing at Chewacla River, AL                                      2022
-	Abstract Review Committee of Research: Symposium, Auburn University, AL                     2022
-	Review committee for Frank Sturm Memorial Fellowship, Auburn University, AL         2022-23
-	Volunteer for Engineering Day, Auburn University, AL                                                     2022-23
-	Volunteer in Creek Cleanup for Parkerson Mill, Auburn University, AL                                2022
-	Volunteer in A Tree Planting Event, Office of Sustainability, Auburn University, AL           2022
-	Senator at Graduate Senator Council, Auburn University, AL                                         2021- 2023
-	Organized a 1-day webinar for the Guide to study abroad, Virtual 				    2021
-	Volunteer as lawnmower cleaner (fundraising) ASABE, Auburn University, AL             2019-22
-	Volunteer as manager for Annual Technical Festival, IIT Roorkee, India                                 2015
+* Organized 8th Annual AGNR Cornerstone event, University of Maryland, 2026
+* Organized a 4-H outreach event representing NRES at Purdue University, 2025
+* Moderator for an oral session, UCOWR/NIWR Annual Conference, Minneapolis, MN 	2025
+* American Geophysical Union (AGU24) OSPA Reviewer, 2024
+* Members at Large, AABFEIO, ASABE, 2024
+* Volunteer for judging Fall Undergraduate Research Expo, Purdue University, IN, 2023
+* Volunteer for Commencement ceremonies, Auburn University, AL, 2022
+* Volunteer to assist the moderator at the Alabama Water Resources Conference, AL, 2022
+* Volunteer for Gator-Byte (Water quality) Testing at Chewacla River, AL, 2022
+* Abstract Review Committee of Research: Symposium, Auburn University, AL, 2022
+* Review committee for Frank Sturm Memorial Fellowship, Auburn University, AL, 2022-23
+* Volunteer for Engineering Day, Auburn University, AL, 2022-23
+* Volunteer in Creek Cleanup for Parkerson Mill, Auburn University, AL, 2022
+* Volunteer at a Tree Planting Event, Office of Sustainability, Auburn University, AL,2022
+* Senator at Graduate Senator Council, Auburn University, AL, 2021- 2023
+* Organized a 1-day webinar for the Guide to study abroad, Virtual, 2021
+* Volunteer as a lawnmower cleaner (fundraising), ASABE, Auburn University, AL,2019-22
+* Volunteer as manager for Annual Technical Festival, IIT Roorkee, India , 2015
 
 ======
   <ul>{% for post in site.teaching reversed %}
