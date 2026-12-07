@@ -23,5 +23,5 @@ main:
   - title: "CV"
     url: /cv/  
     
-  - title: "Gallery"
-    url: /Gallery/
+  #- title: "Gallery"
+   # url: /Gallery/
