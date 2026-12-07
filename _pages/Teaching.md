@@ -11,7 +11,8 @@ redirect_from:
 
 ## Instructor
 
-### **AI: Transforming Food, Agricultural, & Environmental Systems (UG)** — Fall 2026
+### **AI in Food, Ag. & Environment (UG)** — Fall 2026
+- **AI: Transforming Food, Agricultural, & Environmental Systems (UG)**
 - **Focus:** The course serves as a foundation for students with limited to no prior experience in AI. The central question explored is: “What are the best applications of various artificial intelligence tools in sustainable food systems, environmental sciences, agricultural economics, and animal health?”
 
 - **Role & Delivery:** I co-developed and co-teach this undergraduate course through lectures, guest seminars, hands-on assignments, and a term project (AI Trade Show).
@@ -65,7 +66,7 @@ A practical, field-intensive course providing firsthand experience with monitori
   <div style="flex: 1; min-width: 300px;">
     <figure style="margin: 0;">
       <img src="/images/NRES338.png" alt="Field Skills students" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
-      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; font-style: italic;">
+      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: inherit; opacity: 0.85; font-style: italic;">
         Stream discharge measurement. The stream was flooded due to 0.47 inches of overnight rain.
       </figcaption>
     </figure>
@@ -107,7 +108,7 @@ Facilitating multidisciplinary student teams as they tackle real-world environme
   <div style="flex: 1; min-width: 300px;">
     <figure style="margin: 0;">
       <img src="/images/soilphysics.jpg" alt="Soil Physics laboratory" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
-      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; font-style: italic;">
+      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: inherit; opacity: 0.85; font-style: italic;">
         Measurement of soil water infiltration rate
       </figcaption>
     </figure>
