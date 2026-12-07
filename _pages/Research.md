@@ -70,40 +70,6 @@ UAS-based crop water stress assessment and sensor-driven irrigation management f
 
 <div style="clear:both;"></div>
 
-# SELECTED PUBLICATIONS
-
-## Peer-reviewed
-- **Takhellambam, B. S.**, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., & Molinari, R. (2024). **Artificial neural network-empowered projected future rainfall intensity-duration-frequency curves under changing climate**. *Atmospheric Research, 297*, 107122. [DOI](https://doi.org/10.1016/j.atmosres.2023.107122)
-
-- Kumar, H., Srivastava, P., Lamba, J., Lena, B., Diamantopoulos, E., Ortiz, B., **Takhellambam, B.S.**, Morata, G., Bondesan, L., 2023. **A methodology to optimize site-specific field capacity and irrigation thresholds**. *Agricultural Water Management, 286*, 108385. [DOI](https://doi.org/10.1016/j.agwat.2023.108385)
-
-- Zhao, W., Abhishek, A., **Takhellambam, B.S.**, Zhang, J., Zhao, Y., Kinouchi, T., 2023. **Spatiotemporal variability of current and future sub-daily rainfall in Japan using state-of-the-art high-quality datasets**. *Water Resources Research, 59*, e2022WR03430. [DOI](https://doi.org/10.1029/2022WR034305)
-
-- **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Projected mid-century rainfall erosivity under climate change over the southeastern United States**. *Science of The Total Environment*. 161119. [DOI](https://doi.org/10.1016/j.scitotenv.2022.161119)
-
-- **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Temporal disaggregation of hourly precipitation under changing climate over the Southeast United States**. *Scientific Data, 9*, 11. [DOI](https://doi.org/10.1038/s41597-022-01304-7)
-
-- Kumar, H., Srivastava, P., Lamba, J., Diamantopoulos, E., Ortiz, B., Morata, G., **Takhellambam, B.S.**, Bondesan, L., 2022. **Site-specific irrigation scheduling using one-layer soil hydraulic properties and inverse modeling**. *Agricultural Water Management, 273*, 107877. [DOI](https://doi.org/10.1016/j.agwat.2022.107877)
-
-- Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Way, T.R., Sangha, L., **Takhellambam, B.S.**, Morata, G., Molinari, R., 2022. **Within-field variability in nutrients for site-specific agricultural management in irrigated cornfield**. *Journal of ASABE, 65*, 865–880. [DOI](https://doi.org/10.13031/ja.15042)
-
-- Kumar, H., Srivastava, P., Ortiz, B.V., Morata, G., **Takhellambam, B.S.**, Lamba, J., Bondesan, L., 2021. **Field-scale spatial and temporal soil water variability in irrigated croplands**. *Transactions of the ASABE*, 1277–1294. [DOI](https://doi.org/10.13031/trans.14335)
-
-## Non Peer-reviewed
-
-- Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Lyon, S.W., **Takhellambam, B.S.**, Morata, G., Bondesan, L., 2023. **Integral Approach of Unsupervised Learning and Temporal Stability in Irrigation Management**, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://elibrary.asabe.org/azdez.asp?JID=5&AID=54325&CID=oma2023&T=1)
-
-- **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Projected rainfall erosivity under climate change in the southeastern United States**, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://doi.org/10.13031/aim.202200176)
-
-- **Takhellambam, B.S.**, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., 2022. **Assessment of projected change in Intensity-duration-frequency (IDF) curves for Southeastern, United States using Artificial Neural Networks.**, in: ASABE Paper No. 2200175. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://doi.org/10.13031/aim.202200175)
-
-## In Progress/Under Review
-
-- Karki, R., **Takhellambam, B.S.**, Srivastava, P., 2026, **Performance Evaluation of Gridded Climate Data for Capturing Trends and Extremes in Temperature and Precipitation over the Mid-Atlantic Region of US**, *International Journal of Climatology* (Under review).
-
-- **Takhellambam, B.S.**, Srivastava, P., Lamba, Kumar, H., Molinari, R., (2026). **A Bayesian framework for uncertainty quantification of rainfall Intensity–Duration–Frequency (IDF) curves**, *Atmospheric Research* (Under review).
-
-Full publication list → [Google Scholar](https://scholar.google.com/citations?user=I6bZieUAAAAJ&hl=en)
 
 # TOOLS & DATA
 
@@ -113,55 +79,3 @@ Full publication list → [Google Scholar](https://scholar.google.com/citations?
 
 - **VIC + Tile Drainage Module** — Extended Variable Infiltration Capacity land surface model with integrated subsurface drainage processes for poorly drained agricultural soils *(in progress)*.
 
-# PROFESSIONAL SERVICE & AFFILIATIONS
-
-<div style="display: flex; flex-wrap: wrap; gap: 40px; margin-top: 20px;">
-
-  <div style="flex: 1; min-width: 300px; line-height: 1.6;">
-    <h3 style="border-bottom: 2px solid #eee; padding-bottom: 10px;">Professional Memberships</h3>
-    <ul style="list-style-type: none; padding-left: 0;">
-      <li><strong>ASABE</strong> | American Society of Agricultural and Biological Engineers</li>
-      <li><strong>AGU</strong> | American Geophysical Union</li>
-      <li><strong>AWRA</strong> | American Water Resources Association (National & Alabama Sections)</li>
-      <li><strong>AABFEIO</strong> | Association of Agricultural, Biological, and Food Engineers of Indian Origin</li>
-      <li><strong>ASCE</strong> | American Society of Civil Engineers</li>
-    </ul>
-  </div>
-
-  <div style="flex: 1; min-width: 300px; line-height: 1.6;">
-    <h3 style="border-bottom: 2px solid #eee; padding-bottom: 10px;">Leadership & Outreach</h3>
-    <p style="margin-bottom: 8px;"><strong>NRES Ambassador Mentor</strong><br>
-    <span style="color: #666;">Purdue University</span></p>
-    <ul style="padding-left: 18px;">
-      <li>Lead recruitment and mentoring for undergraduate ambassador students.</li>
-      <li>Strategize and execute outreach programs for the Natural Resources & Environmental Sciences department.</li>
-    </ul>
-  </div>
-
-</div>
-
-## Journal Reviewer
-
-*Consistently contributing to the peer-review process for high-impact journals in hydrology, data science, and environmental modeling:*
-
-<div style="font-size: 0.9em; column-count: 2; column-gap: 40px; color: #444;">
-  <ul style="margin-top: 0;">
-    <li>CATENA</li>
-    <li>Scientific Data (Nature Portfolio)</li>
-    <li>Science of the Total Environment</li>
-    <li>Journal of Hydrology: Regional Studies</li>
-    <li>Transactions of the ASABE</li>
-    <li>Geoscientific Model Development</li>
-    <li>Hydrology and Earth System Sciences</li>
-    <li>Agricultural Systems</li>
-    <li>Computers and Electronics in Agriculture</li>
-    <li>Frontier in Artificial Intelligence</li>
-    <li>Modeling Earth Systems and Environment</li>
-    <li>International Soil and Water Conservation Research</li>
-    <li>Groundwater for Sustainable Development</li>
-    <li>Applied Engineering in Agriculture</li>
-    <li>Stochastic Env. Research & Risk Assessment</li>
-    <li>Atmosfera</li>
-    <li>Environmental Modelling and Software</li>
-  </ul>
-</div>
