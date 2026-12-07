@@ -2,52 +2,49 @@
 permalink: /Teaching/
 title: "Teaching"
 author_profile: true
-toc: true
-toc_sticky: true
-toc_label: "Teaching Roles"
-toc_icon: "chalkboard-teacher"
 redirect_from:
-- /md/
-- /Teaching.html
+  - /md/
+  - /Teaching.html
 ---
+
+{% include toc %}
 
 ## Instructor
 
-### Artificial Intelligence in Food & Agriculture
-*Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems (Undergraduate) — Fall 2026*
+### **AI: Transforming Food, Agricultural, & Environmental Systems (UG)** — Fall 2026
+- **Focus:** The course serves as a foundation for students with limited to no prior experience in AI. The central question explored is: “What are the best applications of various artificial intelligence tools in sustainable food systems, environmental sciences, agricultural economics, and animal health?”
 
-**Focus:** The course serves as a foundation for students with limited to no prior experience in AI. The central question explored is: “What are the best applications of various artificial intelligence tools in sustainable food systems, environmental sciences, agricultural economics, and animal health?”
+- **Role & Delivery:** I co-developed and co-teach this undergraduate course through lectures, guest seminars, hands-on assignments, and a term project (AI Trade Show).
 
-**Role & Delivery:** I co-developed and co-teach this undergraduate course through lectures, guest seminars, hands-on assignments, and a term project (AI Trade Show).
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
   <div style="flex: 1; min-width: 300px;">
-    <blockquote style="margin: 0;">
+    <blockquote>
       <strong>Key Objectives:</strong>
       <ul>
         <li>Fundamentals of artificial intelligence</li>
-        <li>Ethical, environmental, legal, and social considerations of artificial intelligence</li>
+        <li> Ethical, environmental, legal, and social considerations of artificial intelligence</li>
         <li>Applications of artificial intelligence in the domain of agriculture and natural resources</li>
-        <li>Future of artificial intelligence in agriculture and natural resources</li>    
+        <li> Future of artificial intelligence in agriculture and natural resources </li>    
       </ul>
     </blockquote>
   </div>
 </div>
 
+  
 ## Co-Instructor
 
-### Environmental Field Skills
-*Undergraduate — Spring 2024 & 2025*
+### **Environmental Field Skills (UG)** — Spring 2024 & 2025
 
-**Focus:** This practical, field-based laboratory course provides hands-on experience with environmental monitoring field techniques, including stream-discharge measurements, slug tests, aquatic sampling, surveying, and wetland delineations, using local sites and watersheds as the classroom.
+- *Focus: This practical, field-based laboratory course provides hands-on experience with environmental monitoring field techniques, including stream-discharge measurements, slug tests, aquatic sampling, surveying, and wetland delineations, using local sites and watersheds as the classroom.*
 
-**Role & Delivery:** I co-teach this four-section course (12 hours per week). My responsibilities include planning and coordinating field activities, designing instructional exercises, leading field and laboratory sessions, and mentoring students in environmental field methods and data collection.
+- **Role & Delivery:** I co-teach this four-section course (12 hours per week). My responsibilities include planning and coordinating field activities, designing instructional exercises, leading field and laboratory sessions, and mentoring students in environmental field methods and data collection.
 
 A practical, field-intensive course providing firsthand experience with monitoring methodologies.
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
   <div style="flex: 1; min-width: 300px;">
-    <blockquote style="margin: 0;">
+    <blockquote>
       <strong>Key Objectives:</strong>
       <ul>
         <li>Instrument calibration</li>
@@ -75,22 +72,23 @@ A practical, field-intensive course providing firsthand experience with monitori
   </div>
 </div>
 
-### Senior Capstone Design
-*Undergraduate — Spring 2024 & 2025*
+
+
+### **Senior Capstone Design (UG)** — Spring 2024 & 2025
 
 Facilitating multidisciplinary student teams as they tackle real-world environmental issues.
 
 - **Service-Learning:** Connecting students with community partners for projects such as stormwater management and urban gardening.
 - **Professional Growth:** Bridging academia with industry through networking and project-based deliverables.
 
+
 ## Teaching Assistant
 
-### Soil Physics
-*Undergraduate/Graduate — Fall 2024*
+### **Soil Physics (UH/Grad)** — Fall 2024
 
-**Focus:** Fundamentals of transport (water, chemicals, heat, and gases) and field spatial variability.
+- *Focus: Fundamentals of transport (water, chemicals, heat, and gases) and field spatial variability.*
 
-**Role & Delivery:** I assisted with laboratory instruction by designing and leading lab sessions, guiding students through experiments, and evaluating laboratory assignments.
+- **Role & Delivery:** I assisted with laboratory instruction by designing and leading lab sessions, guiding students through experiments, and evaluating laboratory assignments.
 
 <div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
   <div style="flex: 1; min-width: 300px;">
@@ -116,8 +114,7 @@ Facilitating multidisciplinary student teams as they tackle real-world environme
   </div>
 </div>
 
-### R Programming for Data Science
-*Graduate — Fall 2021*
+**R Programming for Data Science (Grad)** — Fall 2021
 
 Introducing students to the modern data science workflow using the R ecosystem.
 
@@ -125,9 +122,10 @@ Introducing students to the modern data science workflow using the R ecosystem.
 - **Visualization:** Developing dynamic reports and interactive web applications (Shiny).
 - **Software Development:** Guiding students through the creation and documentation of custom R packages.
 
-## Mentoring & Student Success
+## Mentoring &amp; Student Success
 
 I take great pride in the professional development of my students. Through personalized guidance and research support, my mentees have achieved significant milestones, including:
 
 - **Fulbright Fellowship:** Provided primary mentorship for a student successfully awarded a Fulbright Fellowship to pursue a master's program for international research.
 - **Summer Internships:** Facilitated connections and technical preparation for students securing competitive internships at federal agencies and environmental consultancies.
+
