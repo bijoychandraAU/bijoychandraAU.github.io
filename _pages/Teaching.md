@@ -11,7 +11,7 @@ redirect_from:
 
 ## Instructor
 
-**Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems (Undergraduate)** — Fall 2026
+### **Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems (Undergraduate)** — Fall 2026
 
 **Focus:** The course serves as a foundation for students with limited to no prior experience in AI. The central question explored is: “What are the best applications of various artificial intelligence tools in sustainable food systems, environmental sciences, agricultural economics, and animal health?”
 
@@ -35,7 +35,7 @@ redirect_from:
   
 ## Co-Instructor
 
-**Environmental Field Skills (Undergraduate)** — Spring 2024 & 2025
+### **Environmental Field Skills (Undergraduate)** — Spring 2024 & 2025
 
 *Focus: This practical, field-based laboratory course provides hands-on experience with environmental monitoring field techniques, including stream-discharge measurements, slug tests, aquatic sampling, surveying, and wetland delineations, using local sites and watersheds as the classroom.*
 
@@ -75,7 +75,7 @@ A practical, field-intensive course providing firsthand experience with monitori
 
 
 
-**Senior Capstone Design (Undergraduate)** — Spring 2024 & 2025
+### **Senior Capstone Design (Undergraduate)** — Spring 2024 & 2025
 
 Facilitating multidisciplinary student teams as they tackle real-world environmental issues.
 
@@ -85,7 +85,7 @@ Facilitating multidisciplinary student teams as they tackle real-world environme
 
 ## Teaching Assistant
 
-**Soil Physics (Undergraduate/Graduate)** — Fall 2024
+### **Soil Physics (Undergraduate/Graduate)** — Fall 2024
 
 *Focus: Fundamentals of transport (water, chemicals, heat, and gases) and field spatial variability.*
 
