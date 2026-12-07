@@ -30,10 +30,9 @@ redirect_from:
       </ul>
     </blockquote>
   </div>
+</div>
 
   
-
-
 ## Co-Instructor
 
 **Environmental Field Skills (Undergraduate)** — Spring 2024 & 2025
@@ -74,12 +73,15 @@ A practical, field-intensive course providing firsthand experience with monitori
   </div>
 </div>
 
+
+
 **Senior Capstone Design (Undergraduate)** — Spring 2024 & 2025
 
 Facilitating multidisciplinary student teams as they tackle real-world environmental issues.
 
 - **Service-Learning:** Connecting students with community partners for projects such as stormwater management and urban gardening.
 - **Professional Growth:** Bridging academia with industry through networking and project-based deliverables.
+
 
 ## Teaching Assistant
 
