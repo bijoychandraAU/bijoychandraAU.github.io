@@ -9,7 +9,7 @@ redirect_from:
 
 {% include toc %}
 
-Research Goals: 
+# Research Goals: 
 The overarching goal of my research is to advance sustainable development at the intersection of hydrology, climate science, and agricultural systems. Changing climate and rapid population growth have intensified demands on food and water resources. My work addresses these challenges by developing models, data-driven tools, and management strategies that improve how we understand, predict, and respond to hydroclimatic extremes and agricultural water use.
 
 # RESEARCH THEMES
