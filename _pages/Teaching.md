@@ -17,6 +17,23 @@ redirect_from:
 
 **Role & Delivery:** I co-developed and co-teach this undergraduate course through lectures, guest seminars, hands-on assignments, and a term project (AI Trade Show).
 
+
+<div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
+  <div style="flex: 1; min-width: 300px;">
+    <blockquote>
+      <strong>Key Objectives:</strong>
+      <ul>
+        <li>Fundamentals of artificial intelligence</li>
+        <li> Ethical, environmental, legal, and social considerations of artificial intelligence</li>
+        <li>Applications of artificial intelligence in the domain of agriculture and natural resources</li>
+        <li> Future of artificial intelligence in agriculture and natural resources </li>    
+      </ul>
+    </blockquote>
+  </div>
+
+  
+
+
 ## Co-Instructor
 
 **Environmental Field Skills (Undergraduate)** — Spring 2024 & 2025
