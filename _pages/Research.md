@@ -12,21 +12,22 @@ redirect_from:
 # Research Goals: 
 The overarching goal of my research is to advance sustainable development at the intersection of hydrology, climate science, and agricultural systems. Changing climate and rapid population growth have intensified demands on food and water resources. My work addresses these challenges by developing models, data-driven tools, and management strategies that improve how we understand, predict, and respond to hydroclimatic extremes and agricultural water use.
 
-# RESEARCH THEMES
+# Thematic areas:
 
-## Rainfall Extremes & IDF Curves
+
+- **Extreme Events:**
 Projecting future rainfall intensity-duration-frequency (IDF) curves under climate change using artificial neural networks and Bayesian uncertainty quantification, with direct applications to engineering design, stormwater infrastructure, and flood risk management across the Southeast United States.
 
-## Soil Erosion & Land Use
+- **Soil Erosion & Land Use:**
 Quantifying mid-century rainfall erosivity under climate change and developing Best Management Practices (BMPs) for hilly watersheds using the process-based [WEPP](https://www.fs.usda.gov/ccrc/tool/watershed-erosion-prediction-project-wepp) soil erosion model across diverse farming systems.
 
-## Hydrological Modeling
+- **Hydrological Modeling:**
 Integrating subsurface tile drainage into the [Variable Infiltration Capacity (VIC)](https://vic.readthedocs.io/en/master/Overview/ModelOverview/) land surface model for water and nutrient management in poorly drained agricultural soils; water quality modeling with SWAT; and flood estimation with [HEC-RAS](https://www.hec.usace.army.mil/software/hec-ras/).
 
-## Precision Agriculture & Remote Sensing
+- **Precision Agriculture & Remote Sensing:**
 UAS-based crop water stress assessment and sensor-driven irrigation management for corn and soybean systems, enabling site-specific decision-making under variable field conditions and changing climate.
 
-# RESEARCH EXPERIENCES
+# Experiences:
 
 <div style="margin-bottom: 2rem; overflow: hidden;">
   <img align="left" width="210" src="/images/VIC.PNG" style="margin-right: 24px; margin-bottom: 8px; border-radius: 6px;" alt="VIC tile drainage modeling">
@@ -71,7 +72,7 @@ UAS-based crop water stress assessment and sensor-driven irrigation management f
 <div style="clear:both;"></div>
 
 
-# TOOLS & DATA
+# Tools & Datasets:
 
 - **[PrecipTDS](https://github.com/bijoychandraAU/PrecipTDS)** — R-package for generating projected 15-minute rainfall from CMIP climate model outputs. Available open-source on GitHub.
 
