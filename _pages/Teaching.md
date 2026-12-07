@@ -67,7 +67,7 @@ A practical, field-intensive course providing firsthand experience with monitori
     <figure style="margin: 0;">
       <img src="/images/NRES338.png" alt="Field Skills students" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
       <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: inherit; opacity: 0.85; font-style: italic;">
-        Stream discharge measurement. The stream was flooded due to 0.47 inches of overnight rain.
+        Figure 1: Stream discharge measurement. The stream was flooded due to 0.47 inches of overnight rain.
       </figcaption>
     </figure>
   </div>
@@ -109,7 +109,7 @@ Facilitating multidisciplinary student teams as they tackle real-world environme
     <figure style="margin: 0;">
       <img src="/images/soilphysics.jpg" alt="Soil Physics laboratory" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
       <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: inherit; opacity: 0.85; font-style: italic;">
-        Measurement of soil water infiltration rate
+        Figure 2: Measurement of soil water infiltration rate
       </figcaption>
     </figure>
   </div>
