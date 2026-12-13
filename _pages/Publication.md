@@ -1,113 +1,42 @@
 ---
-permalink: /Teaching/
-title: "Teaching"
+permalink: /Publications/
+title: "Publications"
 author_profile: true
 redirect_from:
-  - /md/
-  - /Teaching.html
+- /md/
+- /Publications.html
 ---
 
 {% include toc %}
 
-## Instructor
+## Peer-reviewed
 
-**Artificial Intelligence: Transforming Food, Agricultural, And Environmental Systems (Undergraduate)** — Fall 2026
+[9]. **Takhellambam, B.S.**, Srivastava, P., Lamba, Kumar, H., Molinari, R., (2026). **A Bayesian framework for uncertainty quantification of rainfall Intensity–Duration–Frequency (IDF) curves**, Atmospheric Research, p.109165. [DOI](https://doi.org/10.1016/j.atmosres.2026.109165)
 
-**Focus:** The course serves as a foundation for students with limited to no prior experience in AI. The central question explored is: “What are the best applications of various artificial intelligence tools in sustainable food systems, environmental sciences, agricultural economics, and animal health?”
+[8]. **Takhellambam, B. S.**, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., Tian, D., & Molinari, R. (2024). **Artificial neural network-empowered projected future rainfall intensity-duration-frequency curves under changing climate**. Atmospheric Research, 297, 107122. [DOI](https://doi.org/10.1016/j.atmosres.2023.107122)
 
-**Role & Delivery:** I co-developed and co-teach this undergraduate course through lectures, guest seminars, hands-on assignments, and a term project (AI Trade Show).
+[7]. Kumar, H., Srivastava, P., Lamba, J., Lena, B., Diamantopoulos, E., Ortiz, B., **Takhellambam, B.S.**, Morata, G., Bondesan, L., 2023. **A methodology to optimize site-specific field capacity and irrigation thresholds**. Agricultural Water Management 286, 108385. [DOI](https://doi.org/10.1016/j.agwat.2023.108385)
 
-## Co-Instructor
+[6]. Zhao, W., Abhishek, A., **Takhellambam, B.S.**, Zhang, J., Zhao, Y., Kinouchi, T., 2023. **Spatiotemporal variability of current and future sub-daily rainfall in Japan using state-of-the-art high-quality datasets**. Water Resource Research 59, e2022WR03430. [DOI](https://doi.org/10.1029/2022WR034305)
 
-**Environmental Field Skills (Undergraduate)** — Spring 2024 & 2025
+[5]. **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Projected mid-century rainfall erosivity under climate change over the southeastern United States**. Science of The Total Environment. 161119. [DOI](https://doi.org/10.1016/j.scitotenv.2022.161119)
 
-*Focus: This practical, field-based laboratory course provides hands-on experience with environmental monitoring field techniques, including stream-discharge measurements, slug tests, aquatic sampling, surveying, and wetland delineations, using local sites and watersheds as the classroom.*
+[4]. **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Temporal disaggregation of hourly precipitation under changing climate over the Southeast United States**. Scientific Data 9, 11. [DOI](https://doi.org/10.1038/s41597-022-01304-7)
 
-**Role & Delivery:** I co-teach this four-section course (12 hours per week). My responsibilities include planning and coordinating field activities, designing instructional exercises, leading field and laboratory sessions, and mentoring students in environmental field methods and data collection.
+[3]. Kumar, H., Srivastava, P., Lamba, J., Diamantopoulos, E., Ortiz, B., Morata, G., **Takhellambam, B.S.**, Bondesan, L., 2022. **Site-specific irrigation scheduling using one-layer soil hydraulic properties and inverse modeling**. Agricultural Water Management 273, 107877. [DOI](https://doi.org/10.1016/j.agwat.2022.107877)
 
-A practical, field-intensive course providing firsthand experience with monitoring methodologies.
+[2]. Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Way, T.R., Sangha, L., **Takhellambam, B.S.**, Morata, G., Molinari, R., 2022. **Within-field variability in nutrients for site-specific agricultural management in irrigated cornfield**. Journal of ASABE, 65, 865–880. [DOI](https://doi.org/10.13031/ja.15042)
 
-<div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
-  <div style="flex: 1; min-width: 300px;">
-    <blockquote>
-      <strong>Key Objectives:</strong>
-      <ul>
-        <li>Instrument calibration</li>
-        <li>Snow survey</li>
-        <li>Topographic maps</li>
-        <li>Soil moisture and temperature mapping</li>
-        <li>River discharge</li>
-        <li>Piezometers and wells</li>
-        <li>Wetland identification</li>
-        <li>Wading discharge measurements</li>
-        <li>Wetlands and water quality</li>
-        <li>Stream geomorphology</li>
-        <li>Channel health evaluation</li>
-      </ul>
-    </blockquote>
-  </div>
+[1]. Kumar, H., Srivastava, P., Ortiz, B.V., Morata, G., **Takhellambam, B.S.**, Lamba, J., Bondesan, L., 2021. **Field-scale spatial and temporal soil water variability in irrigated croplands**. Transactions of the ASABE, 1277–1294. [DOI](https://doi.org/10.13031/trans.14335)
 
-  <div style="flex: 1; min-width: 300px;">
-    <figure style="margin: 0;">
-      <img src="/images/NRES338.png" alt="Field Skills students" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
-      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: #555; font-style: italic;">
-        Stream discharge measurement. The stream was flooded due to 0.47 inches of overnight rain.
-      </figcaption>
-    </figure>
-  </div>
-</div>
+## Other publications
 
-**Senior Capstone Design (Undergraduate)** — Spring 2024 & 2025
+[3]. Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Lyon, S.W., **Takhellambam, B.S.**, Morata, G., Bondesan, L., 2023. **Integral Approach of Unsupervised Learning and Temporal Stability in Irrigation Management**, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://elibrary.asabe.org/azdez.asp?JID=5&AID=54325&CID=oma2023&T=1)
 
-Facilitating multidisciplinary student teams as they tackle real-world environmental issues.
+[2]. **Takhellambam, B.S.**, Srivastava, P., Lamba, J., McGehee, R.P., Kumar, H., Tian, D., 2022. **Projected rainfall erosivity under climate change in the southeastern united states**, in: ASABE Paper No. 2200176. Presented at the Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://doi.org/10.13031/aim.202200176)
 
-- **Service-Learning:** Connecting students with community partners for projects such as stormwater management and urban gardening.
-- **Professional Growth:** Bridging academia with industry through networking and project-based deliverables.
 
-## Teaching Assistant
+## Book Chapter
 
-**Soil Physics (Undergraduate/Graduate)** — Fall 2024
-
-*Focus: Fundamentals of transport (water, chemicals, heat, and gases) and field spatial variability.*
-
-**Role & Delivery:** I assisted with laboratory instruction by designing and leading lab sessions, guiding students through experiments, and evaluating laboratory assignments.
-
-<div style="display: flex; flex-wrap: wrap; gap: 2rem; align-items: flex-start; margin-top: 2rem;">
-  <div style="flex: 1; min-width: 300px;">
-    <blockquote style="margin: 0;">
-      <strong>Key Learning Objectives:</strong>
-      <ul>
-        <li>Understand the fundamental physical processes in soils, including water, chemical, and heat transport.</li>
-        <li>Calculate key soil physical properties and process rates using appropriate input data.</li>
-        <li>Develop practical skills in the principles and methodologies used to assess soil physical properties and processes.</li>
-        <li>Understand the principles of soil structure formation, soil health improvement, and their assessment.</li>
-        <li>Evaluate how soil physical properties and processes influence crop production and environmental quality.</li>
-      </ul>
-    </blockquote>
-  </div>
-
-  <div style="flex: 1; min-width: 300px;">
-    <figure style="margin: 0;">
-      <img src="/images/soilphysics.jpg" alt="Soil Physics laboratory" style="width: 100%; height: auto; border-radius: 6px; box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);">
-      <figcaption style="text-align: center; margin-top: 0.75rem; font-size: 0.95rem; color: #555; font-style: italic;">
-        Measurement of soil water infiltration rate
-      </figcaption>
-    </figure>
-  </div>
-</div>
-
-**R Programming for Data Science (Graduate)** — Fall 2021
-
-Introducing students to the modern data science workflow using the R ecosystem.
-
-- **Reproducibility:** Teaching version control via GitHub and literate programming.
-- **Visualization:** Developing dynamic reports and interactive web applications (Shiny).
-- **Software Development:** Guiding students through the creation and documentation of custom R packages.
-
-## Mentoring &amp; Student Success
-
-I take great pride in the professional development of my students. Through personalized guidance and research support, my mentees have achieved significant milestones, including:
-
-- **Fulbright Fellowship:** Provided primary mentorship for a student successfully awarded a Fulbright Fellowship to pursue a master's program for international research.
-- **Summer Internships:** Facilitated connections and technical preparation for students securing competitive internships at federal agencies and environmental consultancies.
+[1]. Nileshwari, Y., **Takhellambam, B.S.**, 2026. Dynamic crop insights: Real-time monitoring and predictive analytics for corn and soybean growth, in: Swain, K.C., Singha, C., Sahoo, S., Moghimi, A., Pham, Q.B., Pradhan, B. (Eds.), Machine Learning and AI Technology for Agricultural Applications. Academic Press. eBook ISBN: 9780443450518.
 
