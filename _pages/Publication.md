@@ -1,10 +1,11 @@
 ---
-permalink: /Publications/
-title: "Publications"
+layout: archive
+permalink: /Publication/
+title: "Publication"
 author_profile: true
 redirect_from:
 - /md/
-- /Publications.html
+- /Publication.html
 ---
 
 {% include toc %}
