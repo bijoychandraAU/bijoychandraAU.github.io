@@ -43,7 +43,6 @@ PEER-REVIEWED PUBLICATIONS
 
 OTHER PUBLICATIONS
 ======
-[4] Bowling, L., & **Takhellambam, B.** (2024). **Environmental Field Skills Lab Manual**. Purdue University Course Materials.
 
 [3] Kumar, H., Srivastava, P., Lamba, J., Ortiz, B.V., Lyon, S.W., **Takhellambam, B.S.**, Morata, G., & Bondesan, L. (2023). **Integral Approach of Unsupervised Learning and Temporal Stability in Irrigation Management**. In *ASABE Paper No. 2200176*, Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://doi.org/10.13031/aim.202301023)
 
