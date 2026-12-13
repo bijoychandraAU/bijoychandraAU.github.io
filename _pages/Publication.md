@@ -39,5 +39,5 @@ redirect_from:
 
 ## Book Chapter
 
-[1]. Nileshwari, Y., **Takhellambam, B.S.**, 2026. Dynamic crop insights: Real-time monitoring and predictive analytics for corn and soybean growth, in: Swain, K.C., Singha, C., Sahoo, S., Moghimi, A., Pham, Q.B., Pradhan, B. (Eds.), Machine Learning and AI Technology for Agricultural Applications. Academic Press. eBook ISBN: 9780443450518.
+[1]. Nileshwari, Y., **Takhellambam, B.S.**, 2026. **Dynamic crop insights: Real-time monitoring and predictive analytics for corn and soybean growth**, in: Swain, K.C., Singha, C., Sahoo, S., Moghimi, A., Pham, Q.B., Pradhan, B. (Eds.), Machine Learning and AI Technology for Agricultural Applications. Academic Press. eBook ISBN: 9780443450518.
 
