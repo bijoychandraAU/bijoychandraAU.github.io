@@ -9,7 +9,7 @@
 
 main:
   - title: "Publications"
-    url: /publications/
+    url: /Publication/
 
   - title: "Talks"
     url: /talks/    
