@@ -51,6 +51,11 @@ OTHER PUBLICATIONS
 
 [1] **Takhellambam, B.S.**, Srivastava, P., Lamba, J., Zhao, W., Kumar, H., & Tian, D. (2022). **Assessment of projected change in Intensity-duration-frequency (IDF) curves for Southeastern, United States using Artificial Neural Networks**. In *ASABE Paper No. 2200175*, Annual International Meeting, ASABE, St. Joseph, MI, p. 1. [DOI](https://doi.org/10.13031/aim.202200175)
 
+BOOK CHAPTER
+======
+[1]. Nileshwari, Y., **Takhellambam, B.S.**, 2026. **Dynamic crop insights: Real-time monitoring and predictive analytics for corn and soybean growth**, in: Swain, K.C., Singha, C., Sahoo, S., Moghimi, A., Pham, Q.B., Pradhan, B. (Eds.), Machine Learning and AI Technology for Agricultural Applications. Academic Press. eBook ISBN: 9780443450518.
+
+
 TEACHING EXPERIENCE
 ======
 - **Co-Instructor**, University of Maryland, College Park, MD — *Fall 2026*
